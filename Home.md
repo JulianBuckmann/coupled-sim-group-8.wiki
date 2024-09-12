@@ -12,3 +12,9 @@ Next meeting will be 12/09.
 We tried to familiarize ourselves with unity. So far, we got a host and client from different computers, but could not find each other yet. Only the objects at the original spawn points. 
 
 Then we looked through some of the files, objects and code, but we are unsure on where to start, and if we should even be 'touching' these or create new files. 
+
+Questions
+* Are we supposed to program a fully self-driving car or just show the interactions between vehicle and users?
+* Where can we find more basic information on this Unity project? (e.g. the important packages, environment, etc.)
+* Should we be changing some of the code files, create new ones, or both?
+
