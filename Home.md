@@ -22,4 +22,5 @@ Questions
 ## Meeting 13/09
 
 Today we managed to start a game with a automated car, manually driven car and a pedestrian, and go to the same location. 
-Pavlo explained that the automated car drives around waypoints (found in base-WPx). We are playing around with these to change the directory of the car. 
+Pavlo explained that the automated car drives around waypoints (found in base-WPx). We are playing around with these to change the directory of the car.
+The goal before the next meeting is to create a proper routing along the highway for the automatically controlled car. 
