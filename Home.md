@@ -18,3 +18,8 @@ Questions
 * Where can we find more basic information on this Unity project? (e.g. the important packages, environment, etc.)
 * Should we be changing some of the code files, create new ones, or both?
 
+
+## Meeting 13/09
+
+Today we managed to start a game with a automated car, manually driven car and a pedestrian, and go to the same location. 
+Pavlo explained that the automated car drives around waypoints (found in base-WPx). We are playing around with these to change the directory of the car. 
