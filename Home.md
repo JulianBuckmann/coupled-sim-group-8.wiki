@@ -29,6 +29,14 @@ The goal before the next meeting is to create a proper routing along the highway
 ## Meeting 17/09
 
 Action points: 
-Julian: notification to exit highway
-Giannis: overtaking (slower) car on highway
-Sterre: Emergency brake for obstacle + waiting for input to continue.
+* Julian: notification to exit highway
+* Giannis: overtaking (slower) car on highway
+* Sterre: Emergency brake for obstacle + waiting for input to continue.
+
+## Meeting 20/09
+We are still working on the sub-scenarios of last meeting. However, in the next meeting we will decide on the best choice for the rest of the project, since we have been told that we only need to work out 1. If we manage to solve the problems in the sub-scenarios early, we may combine them to create a more extensive scenario.
+We are struggling with applying the contents of the lectures into the project thus far, so next week we will focus more on the course material and how we can apply this into Unity. 
+
+
+
+
