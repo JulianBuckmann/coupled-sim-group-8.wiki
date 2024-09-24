@@ -41,3 +41,5 @@ We are struggling with applying the contents of the lectures into the project th
 Discussed with other groups on how to implement extra vehicles into the existing unity file and how to add path planning to the vehicle
 
 
+Somewhere in the settings change driver to pedestrian:
+player avatar script change to pedestrian
