@@ -44,3 +44,10 @@ Somewhere in the settings change driver to pedestrian:
 player avatar script change to pedestrian
 
 the first car with preplanned route is added
+
+
+## 01/10
+agreed to finish way point route to the self driving car
+
+next Friday try and combine the two existing experiments to have a scenario where something goes wrong.
+from next meeting forward start including images of the project in the log to further describe what we are working on.
