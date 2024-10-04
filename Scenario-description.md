@@ -1,6 +1,8 @@
+_To be elaborated_
+
 Drive on highway
 
-Obstacle
+Encounter obstacle
 
 Solve with remote control
 
