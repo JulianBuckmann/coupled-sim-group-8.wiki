@@ -46,8 +46,18 @@ player avatar script change to pedestrian
 the first car with preplanned route is added
 
 
-## 01/10
+## Meeting 01/10
 agreed to finish way point route to the self driving car
 
 next Friday try and combine the two existing experiments to have a scenario where something goes wrong.
 from next meeting forward start including images of the project in the log to further describe what we are working on.
+
+## Meeting 04/10 
+
+Today we received feedback from Marieke Martens. She helped us visualize how to show human centered design in our scenario. 
+
+We managed to add multiple self driving cars into the environment, to make the scenario more realistic. 
+However, we did not yet combine this into one project, so we will continue on this next week.
+
+Besides, we added a new page into our Wiki, where we will add the scenario in more detail, so as to focus more on what our thoughts and plans with the scenario are instead of just randomly programming. 
+
