@@ -52,6 +52,9 @@ agreed to finish way point route to the self driving car
 next Friday try and combine the two existing experiments to have a scenario where something goes wrong.
 from next meeting forward start including images of the project in the log to further describe what we are working on.
 
+![image](https://github.com/user-attachments/assets/ecd444a6-2711-44de-8286-6e8ad1009353)
+moving vehicles have been added to the highway section of the map so that the automated vehicle will have traffic to merge into when entering the highway.
+
 ## Meeting 04/10 
 
 Today we received feedback from Marieke Martens. She helped us visualize how to show human centered design in our scenario. 
