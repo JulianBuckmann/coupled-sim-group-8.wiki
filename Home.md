@@ -71,3 +71,11 @@ This image is added in assets, animations, colour and then we had to change the 
 Then we can unflip the sign in static eHMI- sprite
 
 
+## Meeting 11/10
+Today we got feedback from Pavlo. The experiment is fine, the most important thing for now is to add more information on the wiki page. So next week, we will finalize the experiment and add more Unity code and thought processes on here. 
+
+
+## Meeting 18/10
+We are finalizing the experiment now, we are finetuning the circuit of Waypoints the car takes. 
+
+
