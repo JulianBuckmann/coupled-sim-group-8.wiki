@@ -79,7 +79,7 @@ Today we got feedback from Pavlo. The experiment is fine, the most important thi
 
 
 ## Meeting 18/10
-We are finalizing the experiment now, we are finetuning the circuit of Waypoints the car takes. 
+We are finalizing the experiment now, we are finetuning the circuit of Waypoints the car takes, adding more cars, passenger messages in the AV, and details. 
 
 To do list before next Tuesday
 - Giannis: add AVs in the other direction
