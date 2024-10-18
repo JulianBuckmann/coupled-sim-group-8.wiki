@@ -62,10 +62,11 @@ However, we did not yet combine this into one project, so we will continue on th
 Besides, we added a new page into our Wiki, where we will add the scenario in more detail, so as to focus more on what our thoughts and plans with the scenario are instead of just randomly programming. 
 
 ## Meeting 09/10
-Today we elaborated on the scenario, started a powerpoint and tried adding messages in unity
+Today we elaborated on the scenario, started a powerpoint and tried adding messages in unity.
+
 Here we added the option:
 ![image](https://github.com/user-attachments/assets/c3f8f161-dc00-4b70-ab86-7228083d1748)
-This image is added in assets, colour and then we had to change the image to sprite
+This image is added in assets, animations, colour and then we had to change the image to sprite
 ![eHMI_Welcome](https://github.com/user-attachments/assets/88664031-6bb6-4236-84d9-4ccf90d9a9cd)
 Then we can unflip the sign in static eHMI- sprite
 
