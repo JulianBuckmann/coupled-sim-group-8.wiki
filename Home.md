@@ -86,3 +86,5 @@ To do list before next Tuesday
 - Sterre: add crashed car with smoke, more standing trees (and maybe more extra "creativity" in the main scene)
 - Julian: add button for clear message
 
+![image](https://github.com/user-attachments/assets/bd1968ae-12f2-4683-835f-a1dcb83a5b38)
+image shows vehicles driving in both directions and a crashed car on the highway which form the scenario of something going wrong.
