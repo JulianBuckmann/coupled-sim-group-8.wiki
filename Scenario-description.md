@@ -1,31 +1,16 @@
-_To be elaborated_
-_To be elaborated_
--Full automoation with driver interference
--Highway
--Unexpected object -> emergency brake (different colours to test how the driver reacts)
--Service provider gives permision to continue (safety of the driver)
--Robot ->driver
--Driver consents to continue (driver -> robot)
+##Scenario Description
 
 The implemented scenario demonstrates full automation interrupted by some necessary driver interference. The scenario takes place on the highway. In the begining of the experiment, the automated vehicle merges successfully with the existing highway traffic. Afterwards, because of the different speed limits of the highway, the robot driver accelerates the car and navigates to the desired destination, which is defined by the driver. 
 
-At some point of the car's trajectory, there is an unexpected incident. Another driving car has crashed with a fallen tree, creating an unexpected obstacle for our autonomous car. 
+At some point of the car's trajectory, there is an unexpected incident. Another driving car has crashed to a fallen tree, creating an unexpected obstacle for our autonomous car. The robot informs the driver that there is danger in front, it stops, and gives the control to the driver. This is the first driving handover of the experiment. 
+
+Then, the robot driver asks the human driver whether to restart its trajectory. At this point, the  human driver cannot be aware of the environment around him as most of his vision is blocked by the tree. In order to ensure the driver's safety, a service provider has to interfere. This provider is going to check, using cameras, radars, lidars, the environment that is not visible from the driver's point of view. As soon as the service provider determines that the restart is safe to be implemented, a message that informs the human driver that everything is clear pops up.
+
+Then, the human driver gives their permission for the car to restart and the second driving handover, from the human to the robot driver, is implemented. 
+
+In order to test the efficiency of the coloured messages that pop up in the dashboard, the same experiment is executed without them. Then, useful conclusions regarding the passenger's safety and comfort can be derived.
 
 
-
-
-
-Our scenario starts with a drive on the highway. 
-The self-driving car is handling the entire driving task until it encounters an unexpected obstacle along the entire road. 
-It will make an emergency brake, but now does not know how to solve the problem. 
-The system will request an intervention from the remote control center,. 
-In the mean time, it will inform the passenger(s) on what is happening via radio. 
-
-
-
-
-
-Inform passenger --> comfort
 
 ## eHMI 
 In the automated vehicle, an Human machine interface (HMI) was used in the form of a text box above the dashboard used to inform the passenger of the automated vehicle on actions that the vehicle is performing. By using interface the goal is to have a form of interaction between the passenger and the vehicle such that the passenger can be aware of the actions that the vehicle is performing in order to create a more comfortable environment which improves the trust in the automated vehicle.
