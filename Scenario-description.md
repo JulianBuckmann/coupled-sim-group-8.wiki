@@ -1,4 +1,19 @@
 _To be elaborated_
+_To be elaborated_
+-Full automoation with driver interference
+-Highway
+-Unexpected object -> emergency brake (different colours to test how the driver reacts)
+-Service provider gives permision to continue (safety of the driver)
+-Robot ->driver
+-Driver consents to continue (driver -> robot)
+
+The implemented scenario demonstrates full automation interrupted by some necessary driver interference. The scenario takes place on the highway. In the begining of the experiment, the automated vehicle merges successfully with the existing highway traffic. Afterwards, because of the different speed limits of the highway, the robot driver accelerates the car and navigates to the desired destination, which is defined by the driver. 
+
+At some point of the car's trajectory, there is an unexpected incident. Another driving car has crashed with a fallen tree, creating an unexpected obstacle for our autonomous car. 
+
+
+
+
 
 Our scenario starts with a drive on the highway. 
 The self-driving car is handling the entire driving task until it encounters an unexpected obstacle along the entire road. 
