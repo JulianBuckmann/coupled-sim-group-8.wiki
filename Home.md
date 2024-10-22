@@ -4,7 +4,7 @@ Welcome to the coupled-sim-group-8 wiki!
 This page contains the log that was kept during the project, for further celebration on the scenario in the experiment please view the Scenario Description page https://github.com/JulianBuckmann/coupled-sim-group-8/wiki/Scenario-description
 ## Meeting 10/09 
 
-We decided on the use case Interstate Pilot Using Driver for Extended Availability.
+In the first meeting we have oriented ourselves on the cases in the book. We decided that we want to work on the use case Interstate Pilot Using Driver for Extended Availability.
 Next meeting will be 12/09.
 
 
@@ -22,15 +22,16 @@ Questions
 
 ## Meeting 13/09
 
-Today we managed to start a game with a automated car, manually driven car and a pedestrian, and go to the same location. 
+Today we managed to start a game with an automated car, a manually driven car and a pedestrian, and go to the same location. 
 Pavlo explained that the automated car drives around waypoints (found in base-WPx). We are playing around with these to change the directory of the car.
 The goal before the next meeting is to create a proper routing along the highway for the automatically controlled car. 
 
 
 ## Meeting 17/09
+We have worked on different routes for the AV. We want to implement several points in the experiment, which is where we will be working on next time.
 
 Action points: 
-* Julian: notification to exit highway
+* Julian: create notification to exit highway
 * Giannis: overtaking (slower) car on highway
 * Sterre: Emergency brake for obstacle + waiting for input to continue.
 
@@ -39,22 +40,25 @@ We are still working on the sub-scenarios of last meeting. However, in the next 
 We are struggling with applying the contents of the lectures into the project thus far, so next week we will focus more on the course material and how we can apply this into Unity. 
 
 ## Meeting 24/09
-Discussed with other groups on how to implement extra vehicles into the existing unity file and how to add path planning to the vehicle
+Today we decided that from now on, we want to work on the experiment with the emergency brake. An unexpected obstacle is blocking the highway and the AV does not know how to proceed, so it will wait for input. 
+Besides, we have discussed with other groups on how to implement extra vehicles into the existing unity file and how to add path planning to the vehicle.
+Adding more vehicles on the highway is crucial for our scenario to be more realistic. 
 
-Somewhere in the settings change driver to pedestrian:
-player avatar script change to pedestrian
+This is what we found on how to add AVs:
+> Somewhere in the settings change driver to pedestrian: player avatar script change to pedestrian
 
-the first car with preplanned route is added
+The first car with preplanned route is now added.
 
 
 ## Meeting 01/10
-agreed to finish way point route to the self driving car
+We agreed to finish way point route to the self driving car.
+The plan for next Friday is to try and combine the two existing experiments (we have now one version with the obstacle and one with the extra car) to have a scenario where something goes wrong.
 
-next Friday try and combine the two existing experiments to have a scenario where something goes wrong.
-from next meeting forward start including images of the project in the log to further describe what we are working on.
+We also agreed to start including more images of the project in the wikilog to further describe what we are working on from now on.
 
 ![image](https://github.com/user-attachments/assets/ecd444a6-2711-44de-8286-6e8ad1009353)
 moving vehicles have been added to the highway section of the map so that the automated vehicle will have traffic to merge into when entering the highway.
+
 
 ## Meeting 04/10 
 
@@ -80,20 +84,25 @@ Today we got feedback from Pavlo. The experiment is fine, the most important thi
 
 
 ## Meeting 18/10
-We are finalizing the experiment now, we are finetuning the circuit of Waypoints the car takes, adding more cars, passenger messages in the AV, and details. 
+We are finalizing the experiment now, which means we are finetuning the circuit of Waypoints the car takes, adding more cars, passenger messages in the AV, and details. 
+
+Since we cannot work in the same version at the same time, we have divided the action points into a list for next meeting.
 
 To do list before next Tuesday
 - Giannis: add AVs in the other direction
-- Sterre: add crashed car with smoke, more standing trees (and maybe more extra "creativity" in the main scene)
-- Julian: add button for clear message
+- Sterre: add crashed car with smoke and more standing trees in the main scene + improve the waypoint circuit.
+- Julian: add the buttons for the messages (like welcome, clear, restart, danger)
+
+Here is a visualization of what we worked on:
 
 ![image](https://github.com/user-attachments/assets/bd1968ae-12f2-4683-835f-a1dcb83a5b38)
 image shows vehicles driving in both directions and a crashed car on the highway which form the scenario of something going wrong.
 In this case it can be seen that the yellow smart is driving around the highway in a clockwise direction, the orange smart is driving in a counter clockwise direction and the grey firebird has crashed into the fallen tree.
 
 ## Meeting 22/10
+The to do list from last meeting is finished and the Unity experiment is mostly finalized.
 Updated the scenario description with regard to the HMI
 
 to do: 
 -  make a video of the scenario
--  add a description of the scenario
+-  elaborate the description of the scenario
