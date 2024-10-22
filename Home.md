@@ -89,6 +89,7 @@ To do list before next Tuesday
 
 ![image](https://github.com/user-attachments/assets/bd1968ae-12f2-4683-835f-a1dcb83a5b38)
 image shows vehicles driving in both directions and a crashed car on the highway which form the scenario of something going wrong.
+In this case it can be seen that the yellow smart is driving around the highway in a clockwise direction, the orange smart is driving in a counter clockwise direction and the grey firebird has crashed into the fallen tree.
 
 ## Meeting 22/10
 Updated the scenario description with regard to the HMI
