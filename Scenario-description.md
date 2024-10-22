@@ -11,3 +11,6 @@ In the mean time, it will inform the passenger(s) on what is happening via radio
 
 
 Inform passenger --> comfort
+
+## eHMI 
+In the automated vehicle, an Human machine interface (HMI) was used in the form of a text box above the dashboard used to inform the passenger of the automated vehicle on actions that the vehicle is performing. By using interface the goal is to have a form of interaction between the passenger and the vehicle such that the passenger can be aware of the actions that the vehicle is performing in order to create a more comfortable environment which improves the trust in the automated vehicle.
