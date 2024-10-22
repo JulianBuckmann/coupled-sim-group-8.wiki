@@ -2,7 +2,7 @@
 
 The implemented scenario demonstrates full automation interrupted by some necessary driver interference. The scenario takes place on the highway. In the begining of the experiment, the automated vehicle merges successfully with the existing highway traffic. Afterwards, because of the different speed limits of the highway, the robot driver accelerates the car and navigates to the desired destination, which is defined by the driver. 
 
-At some point of the car's trajectory, there is an unexpected incident. Another driving car has crashed to a fallen tree, creating an unexpected obstacle for our autonomous car. The robot informs the driver that there is danger in front, it stops, and gives the control to the driver. This is the first driving handover of the experiment. 
+At some point of the car's trajectory, there is an unexpected incident. Another driving car has crashed to a fallen tree, creating an unexpected obstacle for our autonomous car. The robot informs the driver that there is danger in front, it stops, and gives the control to the driver. This is the first handover of the driving control of the experiment (from the robot driver to the human driver). 
 
 Then, the robot driver asks the human driver whether to restart its trajectory. At this point, the  human driver cannot be aware of the environment around him as most of his vision is blocked by the tree. In order to ensure the driver's safety, a service provider has to interfere. This provider is going to check, using cameras, radars, lidars, the environment that is not visible from the driver's point of view. As soon as the service provider determines that the restart is safe to be implemented, a message that informs the human driver that everything is clear pops up.
 
