@@ -1,7 +1,7 @@
 Welcome to the coupled-sim-group-8 wiki!
 
 # Log: 
-This page contains the log that was kept during the project, for further celebration on the scenario in the experiment please view the Scenario Description page
+This page contains the log that was kept during the project, for further celebration on the scenario in the experiment please view the Scenario Description page https://github.com/JulianBuckmann/coupled-sim-group-8/wiki/Scenario-description
 ## Meeting 10/09 
 
 We decided on the use case Interstate Pilot Using Driver for Extended Availability.
