@@ -2,13 +2,15 @@
 
 The implemented scenario demonstrates full automation interrupted by some necessary driver interference. The scenario takes place on the highway. In the begining of the experiment, the automated vehicle merges successfully with the existing highway traffic. Afterwards, because of the different speed limits of the highway, the robot driver accelerates the car and navigates to the desired destination, which is defined by the driver. 
 
-At some point of the car's trajectory, there is an unexpected incident. Another driving car has crashed to a fallen tree, creating an unexpected obstacle for our autonomous car. The robot informs the driver that there is danger in front, it stops, and gives the control to the driver. This is the first handover of the driving control of the experiment (from the robot driver to the human driver). 
+At some point of the AV's trajectory, there is an unexpected incident. Another car has crashed to a fallen tree, creating an unexpected obstacle for our autonomous car. This is visible only very late in the trajectory, so the AV has to execute an emergency brake stop, and at the same time informs the driver that there is danger in front. After it has come to a stop, it will ask "restart?" and wait for the passenger(s)'s input. Here, the passenger can take some time to check if everyone is okay and once everyone has gotten over the initial shock, the car can continue. 
+Thus, here the AV gives the human passengers some control, in when they feel safe to continue again. 
 
-Then, the robot driver asks the human driver whether to restart its trajectory. At this point, the  human driver cannot be aware of the environment around him as most of his vision is blocked by the tree. In order to ensure the driver's safety, a service provider has to interfere. This provider is going to check, using cameras, radars, lidars, the environment that is not visible from the driver's point of view. As soon as the service provider determines that the restart is safe to be implemented, a message that informs the human driver that everything is clear pops up.
+At this point, the  human driver cannot be fully aware of the environment around him as most of his vision is blocked by the tree, thus it is not safe for them to decide on whether to continue the trajectory. Almost the same goes for the robot, part of the vision is blocked so it has difficulty deciding what to do. Besides, the car is not programmed to drive on the opposite site on the highway, since it is very dangerous to go where cars come towards you up to 130 km/h. 
 
-Then, the human driver gives their permission for the car to restart and the second driving handover, from the human to the robot driver, is implemented. 
+In order to ensure the driver's safety, a service provider has to interfere. This external provider, who is not in the car but in a specialized office and trained for these kind of situations, is going to check, using cameras, radars, lidars, the environment that is not visible from the driver's point of view. As soon as the service provider determines that the restart is safe to be implemented, a message that informs the human driver that everything is clear pops up. Thus, the provider gives their permission for the car to restart and hands control back to the AV.
 
-In order to test the efficiency of the coloured messages that pop up in the dashboard, the same experiment is executed without them. Then, useful conclusions regarding the passenger's safety and comfort can be derived.
+
+In order to test the efficiency of the colored messages that pop up in the dashboard, the same experiment is executed without them. Then, useful conclusions regarding the passenger's safety and comfort can be derived.
 
 
 
