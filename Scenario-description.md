@@ -10,12 +10,15 @@ At this point, the  human driver cannot be fully aware of the environment around
 In order to ensure the driver's safety, a service provider has to interfere. This external provider, who is not in the car but in a specialized office and trained for these kind of situations, is going to check, using the sensors from the AV (cameras, radars and lidars), and if applicable it could also check sensors from other AVs in the close environment, to make a well informed decision. As soon as the service provider concludes that the restart is safe to be implemented, a message that informs the human driver that everything is clear pops up. Thus, the provider gives permission for the car to restart and hands control back to the AV.
 
 
-In order to test the efficiency of the colored messages that pop up in the dashboard, the same experiment is executed without them. Then, useful conclusions regarding the passenger's safety and comfort can be derived.
 
 
 
 ## eHMI 
-In the automated vehicle, an Human machine interface (HMI) was used in the form of a text box above the dashboard used to inform the passenger of the automated vehicle on actions that the vehicle is performing. By using interface the goal is to have a form of interaction between the passenger and the vehicle such that the passenger can be aware of the actions that the vehicle is performing in order to create a more comfortable environment which improves the trust in the automated vehicle.
+
+In order to test the efficiency of the colored messages that pop up in the dashboard, the same experiment is executed without them. Then, useful conclusions regarding the passenger's safety and comfort can be derived.
+
+
+In the automated vehicle, a Human machine interface (HMI) was used in the form of a text box above the dashboard used to inform the passenger of the automated vehicle on actions that the vehicle is performing. By using interface the goal is to have a form of interaction between the passenger and the vehicle such that the passenger can be aware of the actions that the vehicle is performing in order to create a more comfortable environment which improves the trust in the automated vehicle.
 
 The following messages can be displayed by the vehicle to inform the passenger:
 
@@ -26,5 +29,5 @@ The following messages can be displayed by the vehicle to inform the passenger:
 ![danger](https://github.com/user-attachments/assets/f12ece51-2fd8-49f5-a421-727dde85dde9)
 
 One of the things that can be observed from the chosen messages that can be displayed to the passenger is the colour of the message. The colour of the message can give extra weight to meaning of the message. Based on the research (Citation A W Utoyo et al 2021 IOP Conf. Ser.: Earth Environ. Sci. 729 012087
-DOI 10.1088/1755-1315/729/1/012087)where the effect of colour on traffic safety was analysed it was attempted to implement this in this project. For example, Red is generally associated with stopping or danger when applied to road signs thus for the message "danger" the colour red was chosen to inform the user that the vehicle would perform an emergency braking action. The colour green is associated to starting to move, confirmation and safety. Thus the messages 'clear' and 'merging' are shown in green in order to comfort the passenger in assuring them that an action is being performed in a safe manner as these messages should only be shown once the system has evaluated that the vehicle is in a safe environment to perform its actions. Lastly, the colour blue is used in a low-intensity situation with decreased danger. So in the project blue was used to merely inform the user in a neutral manner where the condition is considered to be safe but the vehicle is not yet moving for this reason the words "welcome" and "restart" were chosen to be displayed in blue.
+DOI 10.1088/1755-1315/729/1/012087) where the effect of colour on traffic safety was analysed it was attempted to implement this in this project. For example, Red is generally associated with stopping or danger when applied to road signs thus for the message "danger" the colour red was chosen to inform the user that the vehicle would perform an emergency braking action. The colour green is associated to starting to move, confirmation and safety. Thus the messages 'clear' and 'merging' are shown in green in order to comfort the passenger in assuring them that an action is being performed in a safe manner as these messages should only be shown once the system has evaluated that the vehicle is in a safe environment to perform its actions. Lastly, the colour blue is used in a low-intensity situation with decreased danger. So in the project blue was used to merely inform the user in a neutral manner where the condition is considered to be safe but the vehicle is not yet moving for this reason the words "welcome" and "restart" were chosen to be displayed in blue.
 
