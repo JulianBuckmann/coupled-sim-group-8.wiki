@@ -1,4 +1,4 @@
-##Scenario Description
+## Scenario Description
 
 The implemented scenario demonstrates full automation interrupted by some necessary driver interference. The scenario takes place on the highway. In the begining of the experiment, the automated vehicle merges successfully with the existing highway traffic. Afterwards, because of the different speed limits of the highway, the robot driver accelerates the car and navigates to the desired destination, which is defined by the driver. 
 
@@ -31,3 +31,9 @@ The following messages can be displayed by the vehicle to inform the passenger:
 One of the things that can be observed from the chosen messages that can be displayed to the passenger is the colour of the message. The colour of the message can give extra weight to meaning of the message. Based on the research (Citation A W Utoyo et al 2021 IOP Conf. Ser.: Earth Environ. Sci. 729 012087
 DOI 10.1088/1755-1315/729/1/012087) where the effect of colour on traffic safety was analysed it was attempted to implement this in this project. For example, Red is generally associated with stopping or danger when applied to road signs thus for the message "danger" the colour red was chosen to inform the user that the vehicle would perform an emergency braking action. The colour green is associated to starting to move, confirmation and safety. Thus the messages 'clear' and 'merging' are shown in green in order to comfort the passenger in assuring them that an action is being performed in a safe manner as these messages should only be shown once the system has evaluated that the vehicle is in a safe environment to perform its actions. Lastly, the colour blue is used in a low-intensity situation with decreased danger. So in the project blue was used to merely inform the user in a neutral manner where the condition is considered to be safe but the vehicle is not yet moving for this reason the words "welcome" and "restart" were chosen to be displayed in blue.
 
+## Videos
+video without HMI activated
+https://youtu.be/caVw4tFDjDE
+
+video with HMI activated
+https://youtu.be/h27kN1wJDeo
